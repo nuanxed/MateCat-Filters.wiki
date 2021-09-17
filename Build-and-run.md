@@ -1,7 +1,7 @@
 To build this project you need Java 8 and Maven.
 
-For the 2.0.0 Zombie realase the commit hash version of Okapi is not used.
-The official v36 artifacts are used.
+For the 2.0.0 Zombie realise the commit hash version of Okapi is not used.
+The official v36 artefacts are used.
 Seems to work... 
 
 Steps to run:
