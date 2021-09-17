@@ -1,5 +1,32 @@
 To build this project you need Java 8 and Maven.
 
+For the 2.0.0 Zombie realase the commit hash version of Okapi is not used.
+The official v36 artifacts are used.
+Seems to work... 
+
+Steps to run:
+
+Install:
+$ cd MateCat-Filters/filters
+$ mvn clean package -DskipTests
+
+If running in IDE:
+Make sure a config.properties is placed "target/classes".
+
+Run jar (preferably Docker instead see base Readme):
+$ cd target
+$ cp ../src/main/resources/config.sample.properties config.properties
+$ java -cp ".:filters-[YOUR_VERSION].jar" com.matecat.converter.Main
+
+
+
+
+Below is legacy:
+
+------------------------------------------
+
+To build this project you need Java 8 and Maven.
+
 First go into the *pom.xml* file,  find the `<okapi.commit>` tag and copy the hash contained.
 Now you have to install the Okapi code in your local Maven repository. Pay attention to check out to the commit copied before.
 
