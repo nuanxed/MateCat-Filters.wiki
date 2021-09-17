@@ -19,8 +19,6 @@ $ cp ../src/main/resources/config.sample.properties config.properties
 $ java -cp ".:filters-[YOUR_VERSION].jar" com.matecat.converter.Main
 
 
-
-
 Below is legacy:
 
 ------------------------------------------
